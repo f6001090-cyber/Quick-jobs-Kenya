@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frankline's Digital Services</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+  body { background:#f0f4f8; color:#333; line-height:1.6; }
+
+  /* Special Offer Banner */
+  .offer-banner { background: linear-gradient(90deg,#facc15,#f97316); color:white; text-align:center; padding:12px; font-weight:bold; animation: pulse 2s infinite; font-size:0.95rem;}
+  @keyframes pulse {0%,100%{opacity:1;}50%{opacity:0.8;}}
+  .offer-banner a { color:white; text-decoration:none; font-weight:bold; border:1px solid white; padding:5px 12px; border-radius:6px; margin-left:10px; transition:0.3s; }
+  .offer-banner a:hover { background:white; color:#f97316; }
+
+  header { background: linear-gradient(90deg,#4f46e5,#3b82f6); color:white; padding:25px 15px; text-align:center; }
+  header h1 { font-size:1.8rem; margin-bottom:5px; }
+  header p { font-size:0.95rem; }
+
+  nav { display:flex; justify-content:center; gap:15px; margin:20px 0; flex-wrap:wrap; }
+  nav a { text-decoration:none; color:#4f46e5; font-weight:bold; padding:8px 20px; border:2px solid #4f46e5; border-radius:8px; transition: all 0.3s; }
+  nav a:hover { background:#4f46e5; color:white; }
+
+  .container { width:95%; max-width:1000px; margin:auto; }
+
+  section { background:white; padding:25px; margin-bottom:25px; border-radius:15px; box-shadow:0 6px 12px rgba(0,0,0,0.1); opacity:0; transform: translateY(20px); transition:0.6s; }
+  section.show { opacity:1; transform: translateY(0); }
+
+  h2 { color:#4f46e5; margin-bottom:20px; text-align:center; font-size:1.5rem; }
+
+  .services, .portfolio, .pricing, .testimonials { display:flex; flex-direction:column; gap:20px; }
+  @media(min-width:600px){ 
+    .services { flex-direction:row; justify-content:space-between; }
+    .portfolio { flex-direction:row; justify-content:space-between; }
+    .pricing { flex-direction:row; justify-content:space-between; }
+    .testimonials { flex-direction:row; justify-content:space-between; }
+  }
+
+  .service, .portfolio-item, .pricing-item, .testimonial { flex:1; padding:20px; border:1px solid #ddd; border-radius:12px; transition: all 0.4s; text-align:center; background:#fafafa; }
+  .service:hover, .portfolio-item:hover, .pricing-item:hover, .testimonial:hover { transform: translateY(-10px); box-shadow:0 12px 25px rgba(0,0,0,0.15); }
+
+  .service h3, .portfolio-item h4, .pricing-item h3, .testimonial h4 { margin-bottom:10px; color:#3b82f6; }
+  .service p, .portfolio-item p, .pricing-item p, .testimonial p { font-size:0.95rem; }
+
+  .portfolio-item img { width:100%; display:block; cursor:pointer; transition: transform 0.3s; border-radius:10px;}
+  .portfolio-item img:hover { transform: scale(1.05); }
+
+  .btn { display:block; width:fit-content; margin:20px auto 0; text-decoration:none; color:white; background: linear-gradient(90deg,#4f46e5,#3b82f6); padding:12px 25px; border-radius:10px; font-weight:bold; transition:0.3s; }
+  .btn:hover { background: linear-gradient(90deg,#3730a3,#2563eb); transform:scale(1.05); }
+
+  footer { text-align:center; font-size:0.85rem; padding:15px; color:#555; }
+
+  /* Lightbox */
+  .lightbox { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:1000; }
+  .lightbox img { max-width:90%; max-height:80%; border-radius:10px; }
+
+  @media(max-width:600px){
+    .service, .portfolio-item, .pricing-item, .testimonial { margin-bottom:15px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="offer-banner">
+  🎉 Special Offer: 20% Off CVs Today! 
+  <a href="https://wa.me/254727998252?text=Hello,%20I%20want%20the%20Special%20Offer" target="_blank">Grab Now</a>
+</div>
+
+<header>
+  <h1>Frankline's Digital Services</h1>
+  <p>Professional CVs, Posters & Assignment Typing | Fast & Affordable</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>CV / Resume Design</h3>
+        <p>Professional CVs tailored to help you get noticed by employers. Fast delivery within hours.</p>
+      </div>
+      <div class="service">
+        <h3>Poster Design</h3>
+        <p>Eye-catching posters for events, businesses, and personal use. Affordable and creative designs.</p>
+      </div>
+      <div class="service">
+        <h3>Assignment Typing</h3>
+        <p>Quick and accurate typing of your school or college assignments. Delivered on time.</p>
+      </div>
+    </div>
+    <a class="btn" href="https://wa.me/254727998252?text=Hello,%20I%20want%20to%20place%20an%20order" target="_blank">Contact via WhatsApp</a>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+      <div class="portfolio-item">
+        <img src="https://via.placeholder.com/300x200?text=Sample+CV" alt="Sample CV">
+        <h4>Sample CV</h4>
+        <p>A clean and professional CV design ready to impress employers.</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://via.placeholder.com/300x200?text=Sample+Poster" alt="Sample Poster">
+        <h4>Event Poster</h4>
+        <p>A colorful poster design for events, businesses, or personal use.</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://via.placeholder.com/300x200?text=Assignment+Typing" alt="Assignment Typing">
+        <h4>Assignment Typing</h4>
+        <p>Neatly typed assignment ready for submission, accurately formatted.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="pricing">
+      <div class="pricing-item">
+        <h3>CV / Resume</h3>
+        <p>Ksh 150 per CV</p>
+        <a class="btn" href="https://wa.me/254727998252?text=Hello,%20I%20want%20a%20CV" target="_blank">Order Now</a>
+      </div>
+      <div class="pricing-item">
+        <h3>Poster Design</h3>
+        <p>Ksh 200 per poster</p>
+        <a class="btn" href="https://wa.me/254727998252?text=Hello,%20I%20want%20a%20Poster" target="_blank">Order Now</a>
+      </div>
+      <div class="pricing-item">
+        <h3>Assignment Typing</h3>
+        <p>Ksh 100 per assignment</p>
+        <a class="btn" href="https://wa.me/254727998252?text=Hello,%20I%20want%20Assignment%20Typing" target="_blank">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <h4>James K.</h4>
+        <p>"Frankline designed my CV and I got shortlisted for interviews within a week! Highly recommended."</p>
+      </div>
+      <div class="testimonial">
+        <h4>Alice M.</h4>
+        <p>"The poster design was excellent and very creative. It helped my event attract more attendees."</p>
+      </div>
+      <div class="testimonial">
+        <h4>Brian S.</h4>
+        <p>"Assignment typing was fast and accurate. Saved me a lot of stress and time. Great work!"</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Frankline, a digital service provider helping students and professionals create CVs, posters, and assignments. I focus on <strong>speed, quality, and affordability</strong>, so you get your work done quickly without stress.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Ready to get started? Click the button below to reach me directly on WhatsApp and place your order. Fast responses guaranteed!</p>
+    <a class="btn" href="https://wa.me/254727998252?text=Hello,%20I%20want%20to%20place%20an%20order" target="_blank">Message Me Now</a>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2026 Frankline's Digital Services | All Rights Reserved
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <img src="" alt="Preview">
+</div>
+
+<script>
+  // Portfolio lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = lightbox.querySelector('img');
+  document.querySelectorAll('.portfolio-item img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.src;
+      lightbox.style.display = 'flex';
+    });
+  });
+  lightbox.addEventListener('click', () => { lightbox.style.display = 'none'; });
+
+  // Animate sections on scroll
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); }});
+  }, {threshold:0.2});
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
